@@ -1,0 +1,6 @@
+[submodule "IndustryMatcher"]
+	path = IndustryMatcher
+	url = https://github.com/spittard/IndustryMatcher.git
+[submodule "FineTuner"]
+	path = FineTuner
+	url = https://github.com/spittard/FineTuner.git

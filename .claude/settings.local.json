@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo *)",
+      "Bash(gh api *)",
+      "Bash(git clone *)",
+      "Bash(Test-Path \"C:\\\\projects\\\\Docker Setup\\\\.env\")",
+      "Bash(Get-Content \"C:\\\\projects\\\\Docker Setup\\\\.env\")",
+      "Bash(docker --version)",
+      "Bash(winget --version)",
+      "Bash(winget search *)",
+      "PowerShell(Start-Process \"C:\\\\Program Files\\\\Docker\\\\Docker\\\\Docker Desktop.exe\")",
+      "PowerShell(& \"C:\\\\Program Files\\\\Docker\\\\Docker\\\\resources\\\\bin\\\\docker.exe\" info 2>&1)",
+      "PowerShell(\\(Get-WmiObject Win32_ComputerSystem\\).TotalPhysicalMemory / 1GB)"
+    ]
+  }
+}

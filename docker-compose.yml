@@ -1,0 +1,35 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: industry-matcher
+    volumes:
+      - ./IndustryMatcher:/workspace
+    environment:
+      - OLLAMA_URL=http://ollama:11434/api/generate
+    depends_on:
+      - ollama
+    stdin_open: true
+    tty: true
+    command: sleep infinity
+    networks:
+      - matcher-net
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: industry-matcher-ollama
+    volumes:
+      - ollama-models:/root/.ollama
+    ports:
+      - "11434:11434"
+    environment:
+      - OLLAMA_NUM_PARALLEL=4
+    networks:
+      - matcher-net
+
+volumes:
+  ollama-models:
+
+networks:
+  matcher-net:
